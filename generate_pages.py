@@ -5,6 +5,9 @@ import sys
 import os
 from datetime import date
 
+DEFAULT_EMAIL = "puxiaoping@qq.com"
+DEFAULT_NAME = "Pu QiuPing"
+
 TEMPLATE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 def generate(app_name, app_slug, contact_email, permissions_notes="", update_date=None):
